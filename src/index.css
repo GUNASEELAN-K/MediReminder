@@ -1,0 +1,110 @@
+:root {
+  --bg-page: #f3f8fc;
+  --bg-card: #ffffff;
+  --bg-subtle: #f7fafd;
+  --border: #d7e3ee;
+  --border-strong: #b9cde0;
+
+  --text-primary: #102338;
+  --text-secondary: #486079;
+  --text-muted: #5d748c;
+
+  --blue-700: #0b5aa8;
+  --blue-600: #116cc6;
+  --blue-100: #e7f2fd;
+  --blue-200: #c5dff9;
+
+  --green-700: #0f7650;
+  --green-600: #138a5e;
+  --green-100: #e5f6ee;
+  --green-200: #bce7d2;
+
+  --teal-700: #0d6e7b;
+  --teal-100: #e4f4f6;
+
+  --amber-800: #92400e;
+  --amber-100: #fef3c7;
+  --amber-200: #f8d882;
+
+  --rose-700: #be123c;
+  --rose-600: #d11f4a;
+  --rose-100: #ffe6eb;
+  --rose-200: #f7bcc8;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(16, 35, 56, 0.05);
+  --shadow-md: 0 8px 24px rgba(16, 35, 56, 0.08);
+  --shadow-lg: 0 18px 46px rgba(16, 35, 56, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
