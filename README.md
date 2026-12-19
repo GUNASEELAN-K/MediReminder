@@ -13,25 +13,6 @@ A simple, clean, elderly-friendly medicine reminder web application built with *
 - **Local Persistence**: Everything persists across page refreshes in browser `localStorage`.
 - **Responsive & Accessible**: Large readable text, high-contrast white/blue/green palette, generous touch targets, keyboard-friendly modals, and mobile-responsive layouts.
 
-## Setup & Running Locally
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
-3. Open the local URL shown in the terminal (default: `http://localhost:5173`).
-
-### Production Build
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Browser Notifications
 
 Click **Enable Notifications** in the header to grant browser notification permission. While the MediReminder tab is open, it checks for due reminders and displays both browser alerts (when permitted) and in-app notifications.
